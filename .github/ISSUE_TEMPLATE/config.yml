@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request beta access
+    url: mailto:dsyphr7@gmail.com?subject=Dsyphr%20closed%20beta%20access
+    about: Ask for a place in the closed beta.
+  - name: Security report
+    url: https://github.com/Dsyphr/App/security/policy
+    about: Report a vulnerability privately. Do not open a public issue.
+  - name: Support and account deletion
+    url: https://dsyphr.github.io/support/
+    about: Account deletion, data requests, abuse reports and response times.
