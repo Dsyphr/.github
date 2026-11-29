@@ -60,12 +60,12 @@ fail-closed push handling. Translation inference stays on the device.
 
 The project is not accepting unsolicited feature pull requests during the closed
 beta. Focused bug reports, accessibility findings and security reports are
-welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or a
+welcome. Read [CONTRIBUTING.md](https://github.com/Dsyphr/.github/blob/main/CONTRIBUTING.md) before opening an issue or a
 pull request.
 
-- **Bugs and access:** [SUPPORT.md](SUPPORT.md)
-- **Security:** [SECURITY.md](SECURITY.md) — please report privately.
-- **Community:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **Bugs and access:** [SUPPORT.md](https://github.com/Dsyphr/.github/blob/main/SUPPORT.md)
+- **Security:** [SECURITY.md](https://github.com/Dsyphr/.github/blob/main/SECURITY.md) — please report privately.
+- **Community:** [CODE_OF_CONDUCT.md](https://github.com/Dsyphr/.github/blob/main/CODE_OF_CONDUCT.md)
 
 ## License
 
