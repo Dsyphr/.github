@@ -19,8 +19,9 @@ Each person writes in the language they know, and every message arrives in the
 language they prefer — translated on the phone, not by a translation service.
 
 - **21 Indic languages plus English**, with English as the shared pivot.
-- **On-device translation** using AI4Bharat IndicTrans2 and ONNX Runtime. The
-  model downloads once; after that, translation works offline.
+- **On-device translation** using AI4Bharat IndicTrans2 and ONNX Runtime, with
+  IndicXlit for romanized input. Both models ship in the APK; after the first
+  copy into app storage, translation works offline.
 - **Google-only sign-in** with the native Android account picker. No separate
   password and no email/SMTP dependency.
 - **Quiet Signal design** in system, light and dark themes.
@@ -39,10 +40,10 @@ language they prefer — translated on the phone, not by a translation service.
 
 ## Status
 
-`v1.0.0` is a **closed, invite-only beta**. Google OAuth remains in Testing, so
+`v1.0.11` is a **closed, invite-only beta**. Google OAuth remains in Testing, so
 only Google accounts on the test-user list can sign in. Signed APKs are shared
-with invited testers; there is no Play Store listing and this is not a public
-launch.
+with invited testers and updated in-app over Wi-Fi; there is no Play Store
+listing and this is not a public launch.
 
 We are keeping the first group small. To ask for a place, email
 [dsyphr7@gmail.com](mailto:dsyphr7@gmail.com?subject=Dsyphr%20closed%20beta%20access)
@@ -52,9 +53,10 @@ use.
 ## Under the hood
 
 Kotlin and Jetpack Compose on Android 8.0+, Supabase Auth/Postgres/RLS/Realtime,
-Firebase Cloud Messaging, and AI4Bharat IndicTrans2 INT8 through ONNX Runtime.
-The app ships with encrypted session storage, server-stamped messages and
-fail-closed push handling. Translation inference stays on the device.
+Firebase Cloud Messaging, and AI4Bharat IndicTrans2 plus IndicXlit in INT8
+through ONNX Runtime. The app ships with encrypted session storage,
+server-stamped messages, signed in-app updates and fail-closed push handling.
+Translation inference stays on the device.
 
 ## Contributing
 
